@@ -20,4 +20,4 @@ Start prosjektet med workshop eller teambuilding for å etablere relasjoner og f
 Oppsummering
 Et velbalansert team gir: Bedre samarbeid Raskere resultater Økt sannsynlighet for at prosjektet lykkes innenfor tid og budsjett Ved å kombinere faglig mangfold med sosial trygghet og tydelige roller, legger man et solid grunnlag for et effektivt og engasjerende prosjektarbeid.
 
-
+Tipp Topp :)
